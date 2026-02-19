@@ -8,19 +8,56 @@ namespace Tarea_Sobrecarga_de_metodos
 {
     internal class Calculadora
     {
-        public int Sumar(int a, int b)
+        public int Sumar(int num1, int num2)
         {
-            return a + b;
+            return num1 + num2;
         }
 
-        public int Sumar(int a, int b, int c)
+        public int Sumar(int num1, int num2, int num3)
         {
-            return a + b + c;
+            return num1 + num2 + num3;
         }
 
-        public int Sumar(int a, int b, int c, int d)
+        public int Sumar(int num1, int num2, int num3, int num4)
         {
-            return a + b + c + d;
+            return num1 + num2 + num3 + num4;
+        }
+        public void LeeryMostrar()
+        {
+            {
+                Console.WriteLine("------------------Suma de dos numeros-----------------");
+
+                Console.WriteLine("Ingrese el primer número:");
+                int num1 = int.Parse(Console.ReadLine());
+                Console.WriteLine("Ingrese el segundo número:");
+                int num2 = int.Parse(Console.ReadLine());
+                Console.WriteLine("Resultado: " + Sumar(num1, num2));
+            }
+            {
+                Console.WriteLine("------------------Suma de tres numeros-----------------");
+
+                Console.WriteLine("Ingrese el primer número:");
+                int num1 = int.Parse(Console.ReadLine());
+                Console.WriteLine("Ingrese el segundo número:");
+                int num2 = int.Parse(Console.ReadLine());
+                Console.WriteLine("Ingrese el tercer número:");
+                int num3 = int.Parse(Console.ReadLine());
+                Console.WriteLine("Resultado: " + Sumar(num1, num2, num3));
+            }
+            {
+                Console.WriteLine("------------------Suma de cuatro numeros-----------------");
+
+                Console.WriteLine("Ingrese el primer número:");
+                int num1 = int.Parse(Console.ReadLine());
+                Console.WriteLine("Ingrese el segundo número:");
+                int num2 = int.Parse(Console.ReadLine());
+                Console.WriteLine("Ingrese el tercer número:");
+                int num3 = int.Parse(Console.ReadLine());
+                Console.WriteLine("Ingrese el cuarto número:");
+                int num4 = int.Parse(Console.ReadLine());
+                Console.WriteLine("Resultado: " + Sumar(num1, num2, num3, num4));
+            }
+            
         }
     }
 }
